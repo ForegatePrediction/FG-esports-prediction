@@ -3,12 +3,12 @@
   "engine": "esports",
   "channel": "github",
   "kind": "refresh",
-  "generation": "20261203T033401Z-bc4a51e2ca24",
-  "created_at": "2026-12-03T03:34:01.719568+00:00",
-  "code_revision": "33fa5588b4726e0a04a42255cb123d599fd9f0d4",
+  "generation": "20261204T050234Z-a044008aa748",
+  "created_at": "2026-12-04T05:02:34.223490+00:00",
+  "code_revision": "c6fded80ceac10fca39f085670838cd189c113b1",
   "files": {
     "games/cod/ratings.json": {
-      "sha256": "66b668ef2798a73821a87d04f58e4afe11a14d25120516b2b88a812d17d91676",
+      "sha256": "f1448151cf816b0f33a12fc78886bb44fa91ab1cb44d4fbc33d014686e819bc1",
       "bytes": 3064,
       "teams": 29,
       "matches": 2880,
@@ -16,31 +16,31 @@
       "semantic_sha256": "ef1a313e6c95110ee8a3f8feefd04d0a894d520ef5eb376bbd99feff04b08fbd"
     },
     "games/cs2/ratings.json": {
-      "sha256": "e1de49c616e340debfbf83b9763e8c18e6f217f7124bece93a94aba6fc53b5b1",
-      "bytes": 54548,
-      "teams": 561,
-      "matches": 60661,
-      "latest_match": "2026-12-03",
-      "semantic_sha256": "d74951afe28171b1bd0516291d648697204a178afa885958008b0beb8dc8e40b"
+      "sha256": "707c4e1ddbd1b403048b9d94225c533929023e6c308dc201639072f84cfbe227",
+      "bytes": 54860,
+      "teams": 564,
+      "matches": 60812,
+      "latest_match": "2026-12-04",
+      "semantic_sha256": "a6b2a10f0db32528be5b929124cd3ee5127a91420ad1bad24d15d4398d0e7f77"
     },
     "games/dota2/ratings.json": {
-      "sha256": "f3f6705a13d142279cf55d65a079a8b367049f9fa7a9769fc618a93b1275ae2b",
+      "sha256": "e2e7cd04827ba9e89ffcef6b6d9014e6b982591029d2625e4b9b987056093acd",
       "bytes": 15098,
       "teams": 153,
-      "matches": 17449,
-      "latest_match": "2026-12-02",
-      "semantic_sha256": "f4d7e91be337ec625bbecab184d176b4adccbe5f6919f0a87ba07d2b62df8f88"
+      "matches": 17484,
+      "latest_match": "2026-12-03",
+      "semantic_sha256": "7def1f18424a462335fd889c4bd64059facf0fd6ddb2e59c456302d2c8a7a18f"
     },
     "games/kog/ratings.json": {
-      "sha256": "7bbdcc914555c209e47cbd8490ffbe95812c19af6e1c760be694befb774c614d",
-      "bytes": 8069,
+      "sha256": "19c606fc9afaed1ba6f8ce8b150fc0cef4cd5dd15d00896ecec21645d03e7913",
+      "bytes": 8070,
       "teams": 79,
-      "matches": 9041,
-      "latest_match": "2026-11-29",
-      "semantic_sha256": "b9aa9e34ecc9caeb22704f01d1a70cb58507b868f97b4b968c664f0e80498d92"
+      "matches": 9050,
+      "latest_match": "2026-12-03",
+      "semantic_sha256": "fd73ae34d9fd8bfccd50fe53dab53adaec224c496523b6886dfb4548894c1025"
     },
     "games/lol/ratings.json": {
-      "sha256": "85809c124006d76278e711d4ba094c165cf267427d5274f87357dfd735ccc262",
+      "sha256": "d0a056bd88527853f9d45867ed54b41597db44c79284cda9bd75eae9f66d7fe8",
       "bytes": 28692,
       "teams": 282,
       "matches": 30205,
@@ -48,7 +48,7 @@
       "semantic_sha256": "8cdbfc9cb29b8e145f90371747bc9c74b87af6fa7905e11ac89ae7f3b63b2ea7"
     },
     "games/mlbb/ratings.json": {
-      "sha256": "2bae8ae333cfdd81df143179662b7f94563cdd49eacdeaa00bd1a7a70649ee01",
+      "sha256": "bd5515e99d495a62841c79202fedc4044a8b174a79aa2a190598efab2b0748ba",
       "bytes": 9553,
       "teams": 95,
       "matches": 5548,
@@ -56,15 +56,15 @@
       "semantic_sha256": "a7c209f374cf34316b97e03e0c2e24bdabc3983e30e8de5f9ec0c4118fa409a5"
     },
     "games/ow/ratings.json": {
-      "sha256": "72b46c4ef6bf8d62399ab39af0ba9c539cd6db28fd93af7e04407aceab97b750",
-      "bytes": 6808,
-      "teams": 69,
-      "matches": 4686,
-      "latest_match": "2026-11-21",
-      "semantic_sha256": "5119423bd213282960fe2a4d1c1689aff2df529f43aad2f02794e9d9b175aca6"
+      "sha256": "1ce423fddb536cc6c4f7f075ce9ed468156cbed8453a34b1bca5238f8c9d9398",
+      "bytes": 6139,
+      "teams": 62,
+      "matches": 4701,
+      "latest_match": "2026-12-03",
+      "semantic_sha256": "430d76527006bb663becd19533cd5c788b024b28ccb6cd2f4029201e6dbae4a3"
     },
     "games/r6/ratings.json": {
-      "sha256": "037a12ec8180a81c7e1f306c5b02e730ad2eb817b1dfe37c58da9d68a0d221ca",
+      "sha256": "927ea022648003b322ec2a0e04302625c19760c15aaab49148eefa515da57766",
       "bytes": 7326,
       "teams": 73,
       "matches": 3913,
@@ -72,7 +72,7 @@
       "semantic_sha256": "952a667bf7efe7af9d3061b15204d66119a3ccf4baa5ec922274f0c66975dcd8"
     },
     "games/sc2/ratings.json": {
-      "sha256": "fc3289beb9e5f97c58284ea297bb14966e591c4510d6839bcd0e4a6d548fd6f2",
+      "sha256": "353bcfc4809afa2f47eed430c70cb6a26f6945d89c8c4b9ee852b7c656475b42",
       "bytes": 4949,
       "teams": 51,
       "matches": 5480,
@@ -80,7 +80,7 @@
       "semantic_sha256": "48cd3dee436e7370af4cf45f2702612a4f7df149d48ce9cf8e0463725b8a3925"
     },
     "games/scbw/ratings.json": {
-      "sha256": "07a21adfbe0dd6d9ac23075accba80b86d5a66ac737d65b1d830c3f15e008a2a",
+      "sha256": "4542386f89e2c56a72899774ac4f9057aa9737fe34b9d17c295e1e5508818300",
       "bytes": 1713,
       "teams": 17,
       "matches": 478,
@@ -88,20 +88,20 @@
       "semantic_sha256": "b910526e2dcd9c02a11cd822315ffa40f11905d964b554f613f590221f2b0915"
     },
     "games/valorant/ratings.json": {
-      "sha256": "6e612abdc6e4a45604985b00cc5fb27eab4e18454fd0183e458fc0872671ac41",
-      "bytes": 23976,
-      "teams": 243,
-      "matches": 11133,
-      "latest_match": "2026-12-03",
-      "semantic_sha256": "ed4c2982a036aa5e05765d13cc9dea0a03cf4d532cd72faf357b8cf56e1f4f6b"
+      "sha256": "5ac34085067afa6e11ca36f005ee2d786e94180512939899cc9fe70da6e66546",
+      "bytes": 24267,
+      "teams": 246,
+      "matches": 11186,
+      "latest_match": "2026-12-04",
+      "semantic_sha256": "1eb5d8ad5d58dc37a7f875399fba3ef4627528f78436870dead5d893c458a3ff"
     },
     "refresh-status.json": {
-      "sha256": "5a2b12f9126e3d2ea359d15619ca914570010785c0be4f7b97c00e484c946f7c",
+      "sha256": "116be1c59ae768e6a87d4d6bfceb4249d363167fce3722ae23c328c77b28c83e",
       "bytes": 819
     },
     "source-coverage.json": {
-      "sha256": "7e35d299e62d51010850a65d820cc68e7237ed7723572154b8d5f32a13e9da30",
-      "bytes": 60775
+      "sha256": "4427dde6b8cfdcb119d594e8859133b4b47bd687840971356f22a9e220a8ad32",
+      "bytes": 60785
     }
   }
 }
