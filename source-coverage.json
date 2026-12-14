@@ -361,7 +361,7 @@
     }
   },
   "dota2": {
-    "checked_at": "2026-12-13T18:55:27.339893+00:00",
+    "checked_at": "2026-12-14T20:33:56.380827+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "PARI Universe": {
@@ -370,8 +370,8 @@
         "latest_event": "2026 Playoffs"
       },
       "EPL Masters": {
-        "matches": 232,
-        "latest_match": "2026-12-13",
+        "matches": 235,
+        "latest_match": "2026-12-14",
         "latest_event": "Play-In season 4 2026 Group B"
       },
       "EPL World Series": {
@@ -385,7 +385,7 @@
         "latest_event": "#3 2026 Playoffs"
       },
       "DreamLeague": {
-        "matches": 1471,
+        "matches": 1472,
         "latest_match": "2026-12-13",
         "latest_event": "Season 30 2026 Playoffs"
       },
@@ -500,9 +500,9 @@
         "latest_event": "2026 Playoffs"
       },
       "CIS Battle": {
-        "matches": 151,
-        "latest_match": "2025-12-30",
-        "latest_event": "Season 4 2025 Playoffs"
+        "matches": 155,
+        "latest_match": "2026-12-14",
+        "latest_event": "Season 5 2026 Group Stage"
       },
       "FISSURE PLAYGROUND": {
         "matches": 225,
@@ -540,8 +540,8 @@
         "latest_event": "Punch 2024 Playoffs"
       },
       "Esports Pro Circuit ": {
-        "matches": 91,
-        "latest_match": "2026-12-13",
+        "matches": 95,
+        "latest_match": "2026-12-14",
         "latest_event": "Season 4 2026 Playoffs"
       },
       "NEXUS SERIES": {
@@ -557,7 +557,7 @@
     }
   },
   "cs2": {
-    "checked_at": "2026-12-13T18:55:30.840978+00:00",
+    "checked_at": "2026-12-14T20:34:00.059236+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "Gamers Club Liga Série A": {
@@ -586,7 +586,7 @@
         "latest_event": "Finals 2026 Playoffs"
       },
       "CCT Europe": {
-        "matches": 3260,
+        "matches": 3264,
         "latest_match": "2026-12-13",
         "latest_event": "Series #16 2026 Playoffs"
       },
@@ -606,14 +606,14 @@
         "latest_event": "Season 14 2026 Playoffs"
       },
       "United21": {
-        "matches": 1125,
-        "latest_match": "2026-12-13",
-        "latest_event": "Season 60 2026 Group C"
+        "matches": 1128,
+        "latest_match": "2026-12-14",
+        "latest_event": "Season 60 2026 Group D"
       },
       "European Pro League": {
-        "matches": 1106,
-        "latest_match": "2026-12-12",
-        "latest_event": "Season 11 2026 Group D"
+        "matches": 1108,
+        "latest_match": "2026-12-14",
+        "latest_event": "Season 11 2026 Group A"
       },
       "VOID Autumn Cup": {
         "matches": 12,
@@ -626,14 +626,14 @@
         "latest_event": "Season 7 2026 Playoffs"
       },
       "ESEA": {
-        "matches": 3662,
-        "latest_match": "2026-12-11",
+        "matches": 3664,
+        "latest_match": "2026-12-13",
         "latest_event": "Advanced Europe season 59 2026 Playoffs"
       },
       "ESL Challenger League": {
-        "matches": 2782,
-        "latest_match": "2026-12-11",
-        "latest_event": "North America Cup #4 season 52 2026 Playoffs"
+        "matches": 2791,
+        "latest_match": "2026-12-14",
+        "latest_event": "Europe Finals season 52 2026 Playoffs"
       },
       "CIS LAN Championship": {
         "matches": 187,
@@ -1546,8 +1546,8 @@
         "latest_event": "Brno 2026 Playoffs"
       },
       "CROSSFIRE": {
-        "matches": 36,
-        "latest_match": "2026-12-10",
+        "matches": 37,
+        "latest_match": "2026-12-14",
         "latest_event": "Season 7 2026 Playoffs"
       },
       "LD Championship": {
@@ -1559,11 +1559,21 @@
         "matches": 107,
         "latest_match": "2026-12-13",
         "latest_event": "Singapore 2026 Playoffs"
+      },
+      "Epicbet Open": {
+        "matches": 2,
+        "latest_match": "2026-12-14",
+        "latest_event": "Season 2 2026 Group A"
+      },
+      "Punto Gamers Cup": {
+        "matches": 4,
+        "latest_match": "2026-12-13",
+        "latest_event": "Closed Qualifier season 2 2026 Group A"
       }
     }
   },
   "valorant": {
-    "checked_at": "2026-12-13T18:55:32.149310+00:00",
+    "checked_at": "2026-12-14T20:34:01.509137+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "VCT": {
@@ -1657,8 +1667,8 @@
         "latest_event": "Championship 2025 Playoffs"
       },
       "Red Bull Home Ground": {
-        "matches": 50,
-        "latest_match": "2026-12-13",
+        "matches": 51,
+        "latest_match": "2026-12-14",
         "latest_event": "2026 Playoffs"
       },
       "TEN Valorant Global Invitational": {
@@ -1687,8 +1697,8 @@
         "latest_event": "Season 1 2026 Playoffs"
       },
       "Spike Series": {
-        "matches": 48,
-        "latest_match": "2026-12-09",
+        "matches": 49,
+        "latest_match": "2026-12-13",
         "latest_event": "Convergence EMEA - DACH 2026 Playoffs"
       },
       "China National Tournament": {
@@ -1699,7 +1709,7 @@
     }
   },
   "kog": {
-    "checked_at": "2026-12-13T18:55:33.290664+00:00",
+    "checked_at": "2026-12-14T20:34:02.898616+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "RoV Pro League": {
@@ -1760,7 +1770,7 @@
     }
   },
   "mlbb": {
-    "checked_at": "2026-12-13T18:55:34.481952+00:00",
+    "checked_at": "2026-12-14T20:34:04.587689+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "MPL Cambodia": {
@@ -1866,7 +1876,7 @@
     }
   },
   "r6": {
-    "checked_at": "2026-12-13T18:55:35.523256+00:00",
+    "checked_at": "2026-12-14T20:34:05.976046+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "Challenger League": {
@@ -1962,7 +1972,7 @@
     }
   },
   "ow": {
-    "checked_at": "2026-12-13T18:55:36.662314+00:00",
+    "checked_at": "2026-12-14T20:34:07.363099+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "OCS": {
@@ -1983,7 +1993,7 @@
     }
   },
   "cod": {
-    "checked_at": "2026-12-13T18:55:37.748777+00:00",
+    "checked_at": "2026-12-14T20:34:08.748500+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "Esports World Cup": {
@@ -1992,8 +2002,8 @@
         "latest_event": "2026 Playoffs"
       },
       "Call of Duty League": {
-        "matches": 618,
-        "latest_match": "2026-12-12",
+        "matches": 622,
+        "latest_match": "2026-12-14",
         "latest_event": "Kickoff Classic 2027 Playoffs"
       },
       "Call of Duty Challengers": {
@@ -2009,7 +2019,7 @@
     }
   },
   "scbw": {
-    "checked_at": "2026-12-13T18:55:38.833317+00:00",
+    "checked_at": "2026-12-14T20:34:10.100229+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "ASL": {
@@ -2035,7 +2045,7 @@
     }
   },
   "sc2": {
-    "checked_at": "2026-12-13T18:55:39.922432+00:00",
+    "checked_at": "2026-12-14T20:34:11.487199+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "IntoTheTV x SOOP SC2 League": {
