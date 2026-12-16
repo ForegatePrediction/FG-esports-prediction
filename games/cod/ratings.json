@@ -1,11 +1,11 @@
 {
  "game": "cod",
- "updated": "2026-12-04",
- "last_match_date": "2026-11-08",
- "source_matches": 2880,
+ "updated": "2026-12-16",
+ "last_match_date": "2026-12-14",
+ "source_matches": 3013,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 29,
+ "n_teams": 32,
  "teams": {
   "100 Thieves": {
    "rating": 1666.0,
@@ -20,10 +20,10 @@
    "last_date": "2026-08-06"
   },
   "Carolina Royal Ravens": {
-   "rating": 1424.8,
-   "w": 160,
-   "l": 194,
-   "last_date": "2026-11-07"
+   "rating": 1412.0,
+   "w": 162,
+   "l": 200,
+   "last_date": "2026-12-06"
   },
   "Cloud9": {
    "rating": 1441.1,
@@ -32,10 +32,10 @@
    "last_date": "2026-08-07"
   },
   "Cloud9 New York": {
-   "rating": 1541.9,
-   "w": 111,
-   "l": 194,
-   "last_date": "2026-11-08"
+   "rating": 1511.8,
+   "w": 117,
+   "l": 201,
+   "last_date": "2026-12-06"
   },
   "FaZe Clan": {
    "rating": 1482.8,
@@ -44,10 +44,10 @@
    "last_date": "2026-08-08"
   },
   "FaZe Vegas": {
-   "rating": 1624.1,
-   "w": 148,
-   "l": 109,
-   "last_date": "2026-11-07"
+   "rating": 1739.4,
+   "w": 167,
+   "l": 114,
+   "last_date": "2026-12-14"
   },
   "G2 Esports": {
    "rating": 1471.7,
@@ -61,29 +61,47 @@
    "l": 113,
    "last_date": "2026-11-07"
   },
+  "Gentle Green": {
+   "rating": 1461.1,
+   "w": 4,
+   "l": 8,
+   "last_date": "2026-12-06"
+  },
   "Gentle Mates": {
    "rating": 1481.9,
    "w": 18,
    "l": 23,
    "last_date": "2026-08-08"
   },
+  "Houston Empire": {
+   "rating": 1547.1,
+   "w": 10,
+   "l": 10,
+   "last_date": "2026-12-12"
+  },
   "Huntsmen": {
-   "rating": 1501.7,
-   "w": 15,
-   "l": 22,
-   "last_date": "2026-11-06"
+   "rating": 1490.4,
+   "w": 19,
+   "l": 29,
+   "last_date": "2026-12-06"
   },
   "Los Angeles Thieves": {
-   "rating": 1575.9,
-   "w": 298,
-   "l": 173,
-   "last_date": "2026-11-07"
+   "rating": 1585.4,
+   "w": 308,
+   "l": 182,
+   "last_date": "2026-12-12"
+  },
+  "M80 Boston": {
+   "rating": 1476.5,
+   "w": 10,
+   "l": 17,
+   "last_date": "2026-12-12"
   },
   "Miami Heretics": {
-   "rating": 1521.3,
-   "w": 206,
-   "l": 213,
-   "last_date": "2026-11-07"
+   "rating": 1477.3,
+   "w": 209,
+   "l": 219,
+   "last_date": "2026-12-05"
   },
   "Movistar KOI": {
    "rating": 1546.0,
@@ -98,10 +116,10 @@
    "last_date": "2026-08-06"
   },
   "OMiT Brooklyn": {
-   "rating": 1487.5,
-   "w": 17,
-   "l": 16,
-   "last_date": "2026-11-06"
+   "rating": 1429.4,
+   "w": 19,
+   "l": 22,
+   "last_date": "2026-12-05"
   },
   "OpTic Gaming": {
    "rating": 1710.3,
@@ -110,16 +128,16 @@
    "last_date": "2026-08-09"
   },
   "OpTic Texas": {
-   "rating": 1621.9,
-   "w": 285,
-   "l": 195,
-   "last_date": "2026-11-08"
+   "rating": 1651.6,
+   "w": 300,
+   "l": 204,
+   "last_date": "2026-12-13"
   },
   "Paris Gentle Mates": {
-   "rating": 1642.8,
-   "w": 135,
-   "l": 118,
-   "last_date": "2026-11-08"
+   "rating": 1676.4,
+   "w": 155,
+   "l": 133,
+   "last_date": "2026-12-14"
   },
   "Project Notorious": {
    "rating": 1502.3,
@@ -128,10 +146,10 @@
    "last_date": "2026-08-07"
   },
   "Riyadh Falcons": {
-   "rating": 1502.2,
-   "w": 106,
-   "l": 102,
-   "last_date": "2026-11-07"
+   "rating": 1486.1,
+   "w": 112,
+   "l": 108,
+   "last_date": "2026-12-06"
   },
   "Stallions": {
    "rating": 1406.5,
@@ -170,16 +188,16 @@
    "last_date": "2026-08-07"
   },
   "Toronto KOI": {
-   "rating": 1713.9,
-   "w": 119,
-   "l": 94,
-   "last_date": "2026-11-08"
+   "rating": 1694.3,
+   "w": 134,
+   "l": 103,
+   "last_date": "2026-12-13"
   },
   "Vancouver Surge": {
-   "rating": 1397.5,
-   "w": 170,
-   "l": 208,
-   "last_date": "2026-11-06"
+   "rating": 1415.8,
+   "w": 177,
+   "l": 221,
+   "last_date": "2026-12-11"
   }
  }
 }

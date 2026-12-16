@@ -1,11 +1,11 @@
 {
  "game": "mlbb",
- "updated": "2026-12-04",
- "last_match_date": "2026-11-15",
- "source_matches": 5548,
+ "updated": "2026-12-16",
+ "last_match_date": "2026-12-13",
+ "source_matches": 5594,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 95,
+ "n_teams": 94,
  "teams": {
   " Evil Eye Esports": {
    "rating": 1426.6,
@@ -14,10 +14,10 @@
    "last_date": "2026-11-01"
   },
   " Vigor Apex": {
-   "rating": 1686.1,
-   "w": 28,
-   "l": 6,
-   "last_date": "2026-11-15"
+   "rating": 1630.2,
+   "w": 37,
+   "l": 15,
+   "last_date": "2026-12-13"
   },
   "AC Esports": {
    "rating": 1436.8,
@@ -68,10 +68,10 @@
    "last_date": "2026-10-25"
   },
   "Bacon Time": {
-   "rating": 1641.0,
+   "rating": 1572.9,
    "w": 39,
-   "l": 20,
-   "last_date": "2026-10-18"
+   "l": 24,
+   "last_date": "2026-12-10"
   },
   "Bigetron MY by VIT": {
    "rating": 1473.4,
@@ -145,17 +145,23 @@
    "l": 8,
    "last_date": "2026-08-05"
   },
-  "FORZE Esports": {
-   "rating": 1670.3,
-   "w": 148,
-   "l": 158,
-   "last_date": "2026-06-21"
+  "Evil": {
+   "rating": 1491.0,
+   "w": 12,
+   "l": 15,
+   "last_date": "2026-12-11"
   },
   "FUT Esports": {
    "rating": 1725.1,
    "w": 28,
    "l": 11,
    "last_date": "2026-11-15"
+  },
+  "Falcon Esports": {
+   "rating": 1723.9,
+   "w": 45,
+   "l": 24,
+   "last_date": "2026-12-13"
   },
   "Falcons Vega": {
    "rating": 1536.5,
@@ -301,12 +307,6 @@
    "l": 5,
    "last_date": "2026-11-14"
   },
-  "Niightmare Esports": {
-   "rating": 1398.1,
-   "w": 3,
-   "l": 10,
-   "last_date": "2026-07-03"
-  },
   "ONIC": {
    "rating": 1552.6,
    "w": 203,
@@ -373,6 +373,12 @@
    "l": 24,
    "last_date": "2026-10-11"
   },
+  "Saigon Phantom": {
+   "rating": 1507.2,
+   "w": 4,
+   "l": 4,
+   "last_date": "2026-12-12"
+  },
   "See You Soon": {
    "rating": 1357.2,
    "w": 23,
@@ -408,6 +414,12 @@
    "w": 27,
    "l": 35,
    "last_date": "2026-07-26"
+  },
+  "Team Falcons Academy": {
+   "rating": 1560.7,
+   "w": 9,
+   "l": 7,
+   "last_date": "2026-12-13"
   },
   "Team Falcons PH": {
    "rating": 1696.9,
@@ -506,16 +518,10 @@
    "last_date": "2026-11-15"
   },
   "Tenacity": {
-   "rating": 1569.3,
-   "w": 33,
-   "l": 20,
-   "last_date": "2026-10-18"
-  },
-  "The Huns Esports": {
-   "rating": 1549.7,
-   "w": 6,
-   "l": 3,
-   "last_date": "2026-07-04"
+   "rating": 1539.3,
+   "w": 34,
+   "l": 23,
+   "last_date": "2026-12-11"
   },
   "The MongolZ": {
    "rating": 1449.1,
@@ -552,18 +558,6 @@
    "w": 35,
    "l": 44,
    "last_date": "2026-11-12"
-  },
-  "Verso Time": {
-   "rating": 1842.8,
-   "w": 201,
-   "l": 126,
-   "last_date": "2026-06-21"
-  },
-  "Virtus.pro": {
-   "rating": 1663.1,
-   "w": 179,
-   "l": 132,
-   "last_date": "2026-06-21"
   },
   "Yangon Galacticos": {
    "rating": 1724.3,
