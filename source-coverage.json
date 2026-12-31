@@ -361,7 +361,7 @@
     }
   },
   "dota2": {
-    "checked_at": "2026-12-30T11:39:36.083044+00:00",
+    "checked_at": "2026-12-31T12:00:07.886333+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "PARI Universe": {
@@ -562,7 +562,7 @@
     }
   },
   "cs2": {
-    "checked_at": "2026-12-30T11:39:39.714680+00:00",
+    "checked_at": "2026-12-31T12:00:11.438443+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "Gamers Club Liga Série A": {
@@ -611,7 +611,7 @@
         "latest_event": "Season 14 2026 Playoffs"
       },
       "United21": {
-        "matches": 1156,
+        "matches": 1158,
         "latest_match": "2026-12-30",
         "latest_event": "Christmas Cup season 2 2026 Playoffs"
       },
@@ -1593,7 +1593,7 @@
     }
   },
   "valorant": {
-    "checked_at": "2026-12-30T11:39:41.315736+00:00",
+    "checked_at": "2026-12-31T12:00:12.642138+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "VCT": {
@@ -1734,7 +1734,7 @@
     }
   },
   "kog": {
-    "checked_at": "2026-12-30T11:39:42.705230+00:00",
+    "checked_at": "2026-12-31T12:00:13.832279+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "RoV Pro League": {
@@ -1748,9 +1748,9 @@
         "latest_event": "Winter 2026 Playoffs"
       },
       "King Pro League": {
-        "matches": 666,
-        "latest_match": "2026-12-30",
-        "latest_event": "Spring 2027 Stage 1 Group 3"
+        "matches": 669,
+        "latest_match": "2026-12-31",
+        "latest_event": "Spring 2027 Stage 1 Group 2"
       },
       "Garena Challenger Series": {
         "matches": 126,
@@ -1768,9 +1768,9 @@
         "latest_event": "Promotion 2027 Playoffs"
       },
       "Honor of Kings": {
-        "matches": 277,
-        "latest_match": "2026-12-30",
-        "latest_event": "International Championship 2026 Group B"
+        "matches": 280,
+        "latest_match": "2026-12-31",
+        "latest_event": "International Championship 2026 Playoffs"
       },
       "Arena of Valor Premier League": {
         "matches": 47,
@@ -1795,7 +1795,7 @@
     }
   },
   "mlbb": {
-    "checked_at": "2026-12-30T11:39:44.093891+00:00",
+    "checked_at": "2026-12-31T12:00:14.972825+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "MPL Cambodia": {
@@ -1899,14 +1899,14 @@
         "latest_event": "SEA 2026 Playoffs"
       },
       "EPL World Series": {
-        "matches": 35,
+        "matches": 36,
         "latest_match": "2026-12-30",
         "latest_event": "Southeast Asia season 1 2026 Playoffs"
       }
     }
   },
   "r6": {
-    "checked_at": "2026-12-30T11:39:45.483052+00:00",
+    "checked_at": "2026-12-31T12:00:16.012625+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "Challenger League": {
@@ -2002,7 +2002,7 @@
     }
   },
   "ow": {
-    "checked_at": "2026-12-30T11:39:46.820218+00:00",
+    "checked_at": "2026-12-31T12:00:17.100630+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "OCS": {
@@ -2023,7 +2023,7 @@
     }
   },
   "cod": {
-    "checked_at": "2026-12-30T11:39:48.206220+00:00",
+    "checked_at": "2026-12-31T12:00:18.186481+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "Esports World Cup": {
@@ -2049,7 +2049,7 @@
     }
   },
   "scbw": {
-    "checked_at": "2026-12-30T11:39:49.659095+00:00",
+    "checked_at": "2026-12-31T12:00:19.220289+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "ASL": {
@@ -2075,7 +2075,7 @@
     }
   },
   "sc2": {
-    "checked_at": "2026-12-30T11:39:52.500458+00:00",
+    "checked_at": "2026-12-31T12:00:21.410674+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "IntoTheTV x SOOP SC2 League": {
@@ -2084,9 +2084,9 @@
         "latest_event": "Premier #2 2026 Playoffs"
       },
       "WardiTV": {
-        "matches": 574,
-        "latest_match": "2026-12-22",
-        "latest_event": "2026 Group D"
+        "matches": 579,
+        "latest_match": "2026-12-30",
+        "latest_event": "2026 Seeding Group 1"
       },
       "RSL Revival": {
         "matches": 234,
@@ -2229,9 +2229,9 @@
         "latest_event": "2026 Playoffs"
       },
       "3D!+Pomi Series": {
-        "matches": 20,
-        "latest_match": "2026-12-27",
-        "latest_event": "Winter 2026 Group C"
+        "matches": 27,
+        "latest_match": "2026-12-30",
+        "latest_event": "Winter 2026 Playoffs"
       }
     }
   }
