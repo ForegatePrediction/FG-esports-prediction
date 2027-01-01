@@ -1,11 +1,11 @@
 {
  "game": "kog",
- "updated": "2026-12-16",
- "last_match_date": "2026-12-13",
- "source_matches": 9137,
+ "updated": "2027-01-01",
+ "last_match_date": "2027-01-01",
+ "source_matches": 9329,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 79,
+ "n_teams": 83,
  "teams": {
   " King Pro League": {
    "rating": 1660.9,
@@ -20,10 +20,10 @@
    "last_date": "2026-10-11"
   },
   "AG Super Play": {
-   "rating": 1605.9,
-   "w": 289,
+   "rating": 1649.8,
+   "w": 292,
    "l": 169,
-   "last_date": "2026-10-21"
+   "last_date": "2026-12-30"
   },
   "AG.AL": {
    "rating": 1753.1,
@@ -32,28 +32,28 @@
    "last_date": "2026-08-08"
   },
   "ANK Gaming": {
-   "rating": 1703.2,
-   "w": 109,
-   "l": 93,
-   "last_date": "2026-12-09"
+   "rating": 1666.6,
+   "w": 120,
+   "l": 103,
+   "last_date": "2026-12-27"
   },
   "Aurora Gaming": {
-   "rating": 1613.5,
-   "w": 14,
-   "l": 7,
-   "last_date": "2026-11-22"
+   "rating": 1630.3,
+   "w": 24,
+   "l": 10,
+   "last_date": "2026-12-31"
   },
   "BOOM Esports": {
-   "rating": 1466.9,
-   "w": 44,
+   "rating": 1579.3,
+   "w": 54,
    "l": 63,
-   "last_date": "2026-11-22"
+   "last_date": "2027-01-01"
   },
   "BOOM Esports VN": {
-   "rating": 1577.4,
-   "w": 41,
-   "l": 27,
-   "last_date": "2026-12-11"
+   "rating": 1567.6,
+   "w": 46,
+   "l": 35,
+   "last_date": "2026-12-20"
   },
   "BOX Gaming": {
    "rating": 1500.4,
@@ -73,6 +73,12 @@
    "l": 106,
    "last_date": "2026-12-12"
   },
+  "Bigetron by Vitality": {
+   "rating": 1525.7,
+   "w": 30,
+   "l": 31,
+   "last_date": "2026-12-31"
+  },
   "Blacklist International": {
    "rating": 1560.6,
    "w": 50,
@@ -80,10 +86,10 @@
    "last_date": "2026-08-04"
   },
   "Buriram United Esports": {
-   "rating": 1672.6,
-   "w": 172,
-   "l": 112,
-   "last_date": "2026-12-11"
+   "rating": 1657.5,
+   "w": 182,
+   "l": 120,
+   "last_date": "2026-12-26"
   },
   "China": {
    "rating": 1694.7,
@@ -92,10 +98,10 @@
    "last_date": "2026-09-28"
   },
   "DOMINATOR by NEMESIS": {
-   "rating": 1504.0,
-   "w": 19,
-   "l": 18,
-   "last_date": "2026-11-22"
+   "rating": 1535.2,
+   "w": 27,
+   "l": 21,
+   "last_date": "2026-12-30"
   },
   "Deep Cross Gaming": {
    "rating": 1502.4,
@@ -104,34 +110,28 @@
    "last_date": "2026-12-12"
   },
   "Douyu Gaming": {
-   "rating": 1429.4,
-   "w": 81,
-   "l": 149,
-   "last_date": "2026-10-20"
-  },
-  "Dragon Ranger Gaming": {
-   "rating": 1511.3,
-   "w": 191,
-   "l": 167,
-   "last_date": "2026-07-23"
+   "rating": 1442.9,
+   "w": 84,
+   "l": 154,
+   "last_date": "2027-01-01"
   },
   "EDward Gaming": {
-   "rating": 1705.2,
-   "w": 189,
-   "l": 207,
-   "last_date": "2026-11-05"
+   "rating": 1699.3,
+   "w": 192,
+   "l": 209,
+   "last_date": "2026-12-31"
   },
   "FPT Polytechnic": {
-   "rating": 1728.3,
-   "w": 138,
-   "l": 126,
-   "last_date": "2026-12-09"
+   "rating": 1703.8,
+   "w": 151,
+   "l": 136,
+   "last_date": "2026-12-27"
   },
   "FULL SENSE": {
-   "rating": 1619.8,
-   "w": 180,
-   "l": 97,
-   "last_date": "2026-12-13"
+   "rating": 1621.0,
+   "w": 188,
+   "l": 107,
+   "last_date": "2026-12-20"
   },
   "GAM Esports": {
    "rating": 1461.3,
@@ -140,10 +140,10 @@
    "last_date": "2026-10-24"
   },
   "Geekay Esports": {
-   "rating": 1638.7,
-   "w": 20,
+   "rating": 1682.1,
+   "w": 26,
    "l": 11,
-   "last_date": "2026-11-22"
+   "last_date": "2026-12-28"
   },
   "Godji Check": {
    "rating": 1364.1,
@@ -152,10 +152,10 @@
    "last_date": "2026-10-10"
   },
   "Hero JiuJing": {
-   "rating": 1569.4,
-   "w": 158,
-   "l": 173,
-   "last_date": "2026-11-22"
+   "rating": 1561.8,
+   "w": 161,
+   "l": 175,
+   "last_date": "2027-01-01"
   },
   "Hong Kong": {
    "rating": 1566.9,
@@ -164,10 +164,10 @@
    "last_date": "2026-09-28"
   },
   "Hong Kong Attitude": {
-   "rating": 1557.9,
+   "rating": 1489.5,
    "w": 90,
-   "l": 101,
-   "last_date": "2026-12-11"
+   "l": 107,
+   "last_date": "2026-12-17"
   },
   "Hydra Esports": {
    "rating": 1272.5,
@@ -182,10 +182,10 @@
    "last_date": "2026-11-29"
   },
   "Influence Rage": {
-   "rating": 1535.4,
-   "w": 7,
-   "l": 6,
-   "last_date": "2026-08-03"
+   "rating": 1467.6,
+   "w": 10,
+   "l": 16,
+   "last_date": "2026-12-31"
   },
   "JA Gaming": {
    "rating": 1387.3,
@@ -194,16 +194,16 @@
    "last_date": "2026-08-29"
   },
   "JD Gaming": {
-   "rating": 1789.8,
-   "w": 232,
-   "l": 198,
-   "last_date": "2026-11-14"
+   "rating": 1748.1,
+   "w": 235,
+   "l": 200,
+   "last_date": "2026-12-31"
   },
   "JGame Esports": {
-   "rating": 1337.5,
-   "w": 0,
-   "l": 9,
-   "last_date": "2026-11-22"
+   "rating": 1355.5,
+   "w": 4,
+   "l": 17,
+   "last_date": "2026-12-30"
   },
   "JLY": {
    "rating": 1305.3,
@@ -212,10 +212,10 @@
    "last_date": "2026-08-29"
   },
   "Kagendra": {
-   "rating": 1424.7,
-   "w": 18,
-   "l": 31,
-   "last_date": "2026-11-22"
+   "rating": 1456.2,
+   "w": 24,
+   "l": 36,
+   "last_date": "2026-12-30"
   },
   "King of Gamers Club": {
    "rating": 1478.4,
@@ -230,16 +230,22 @@
    "last_date": "2026-09-07"
   },
   "Kuaishou Gaming": {
-   "rating": 1658.8,
-   "w": 260,
+   "rating": 1678.1,
+   "w": 263,
    "l": 202,
-   "last_date": "2026-11-01"
+   "last_date": "2027-01-01"
   },
   "LGD NBW": {
    "rating": 1676.6,
    "w": 217,
    "l": 223,
    "last_date": "2026-11-07"
+  },
+  "LOS": {
+   "rating": 1386.3,
+   "w": 3,
+   "l": 10,
+   "last_date": "2027-01-01"
   },
   "LT Gaming": {
    "rating": 1486.8,
@@ -265,23 +271,23 @@
    "l": 216,
    "last_date": "2026-09-16"
   },
-  "Nongshim RedForce": {
-   "rating": 1490.1,
-   "w": 38,
-   "l": 43,
-   "last_date": "2026-07-31"
+  "Natus Vincere": {
+   "rating": 1470.2,
+   "w": 4,
+   "l": 6,
+   "last_date": "2026-12-30"
   },
-  "OG": {
-   "rating": 1511.9,
-   "w": 13,
-   "l": 16,
-   "last_date": "2026-07-31"
+  "Nongshim RedForce": {
+   "rating": 1417.2,
+   "w": 39,
+   "l": 49,
+   "last_date": "2026-12-29"
   },
   "ONE Team": {
-   "rating": 1538.6,
+   "rating": 1493.2,
    "w": 106,
-   "l": 104,
-   "last_date": "2026-12-13"
+   "l": 110,
+   "last_date": "2026-12-18"
   },
   "One Star Esports": {
    "rating": 1442.3,
@@ -302,16 +308,22 @@
    "last_date": "2026-09-28"
   },
   "Qing Jiu Club": {
-   "rating": 1602.2,
-   "w": 185,
-   "l": 207,
-   "last_date": "2026-09-13"
+   "rating": 1590.2,
+   "w": 188,
+   "l": 209,
+   "last_date": "2026-12-31"
   },
   "ROC Esports": {
-   "rating": 1538.9,
+   "rating": 1555.5,
+   "w": 16,
+   "l": 15,
+   "last_date": "2026-12-30"
+  },
+  "Rex Regum Qeon": {
+   "rating": 1457.9,
    "w": 8,
    "l": 10,
-   "last_date": "2026-08-08"
+   "last_date": "2026-12-28"
   },
   "Rex Regum Qeon VN": {
    "rating": 1286.5,
@@ -325,11 +337,11 @@
    "l": 192,
    "last_date": "2026-11-22"
   },
-  "Royal Never Give Up": {
-   "rating": 1505.5,
-   "w": 103,
-   "l": 120,
-   "last_date": "2026-07-27"
+  "S8UL Esports": {
+   "rating": 1336.6,
+   "w": 0,
+   "l": 10,
+   "last_date": "2026-12-29"
   },
   "SOLYX ESPORTS": {
    "rating": 1412.7,
@@ -355,11 +367,17 @@
    "l": 5,
    "last_date": "2026-09-16"
   },
+  "TNT Tropang Alab": {
+   "rating": 1439.5,
+   "w": 5,
+   "l": 8,
+   "last_date": "2026-12-30"
+  },
   "TOP Esports Armor": {
-   "rating": 1653.0,
+   "rating": 1609.1,
    "w": 168,
-   "l": 185,
-   "last_date": "2026-10-31"
+   "l": 188,
+   "last_date": "2026-12-30"
   },
   "Talent Gaming": {
    "rating": 1789.2,
@@ -385,6 +403,12 @@
    "l": 83,
    "last_date": "2026-10-18"
   },
+  "Team Stallions": {
+   "rating": 1406.0,
+   "w": 5,
+   "l": 10,
+   "last_date": "2026-12-31"
+  },
   "Team Vitality": {
    "rating": 1542.3,
    "w": 26,
@@ -392,16 +416,16 @@
    "last_date": "2026-08-05"
   },
   "Team WE": {
-   "rating": 1519.8,
-   "w": 76,
-   "l": 123,
-   "last_date": "2026-07-26"
+   "rating": 1494.5,
+   "w": 80,
+   "l": 129,
+   "last_date": "2027-01-01"
   },
   "Tenacity": {
-   "rating": 1570.1,
-   "w": 77,
-   "l": 68,
-   "last_date": "2026-12-13"
+   "rating": 1768.6,
+   "w": 98,
+   "l": 78,
+   "last_date": "2026-12-27"
   },
   "Titan King's Legion": {
    "rating": 1477.8,
@@ -416,10 +440,10 @@
    "last_date": "2026-09-05"
   },
   "UU Gamers": {
-   "rating": 1632.9,
-   "w": 222,
-   "l": 175,
-   "last_date": "2026-09-19"
+   "rating": 1638.9,
+   "w": 224,
+   "l": 178,
+   "last_date": "2026-12-31"
   },
   "Virtus.pro": {
    "rating": 1535.2,
@@ -452,16 +476,16 @@
    "last_date": "2026-09-15"
   },
   "Weibo Gaming": {
-   "rating": 1786.2,
-   "w": 282,
-   "l": 211,
-   "last_date": "2026-11-14"
+   "rating": 1743.1,
+   "w": 283,
+   "l": 214,
+   "last_date": "2026-12-30"
   },
   "Wolves": {
-   "rating": 1631.6,
-   "w": 315,
-   "l": 201,
-   "last_date": "2026-11-04"
+   "rating": 1674.8,
+   "w": 318,
+   "l": 202,
+   "last_date": "2026-12-30"
   },
   "Xianyou Gaming": {
    "rating": 1497.1,
@@ -476,10 +500,10 @@
    "last_date": "2026-12-13"
   },
   "eStar Pro": {
-   "rating": 1410.1,
-   "w": 92,
-   "l": 129,
-   "last_date": "2026-07-26"
+   "rating": 1451.9,
+   "w": 94,
+   "l": 132,
+   "last_date": "2026-12-31"
   }
  }
 }

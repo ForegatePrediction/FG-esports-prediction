@@ -1,11 +1,11 @@
 {
  "game": "dota2",
- "updated": "2026-12-16",
- "last_match_date": "2026-12-15",
- "source_matches": 17775,
+ "updated": "2027-01-01",
+ "last_match_date": "2026-12-29",
+ "source_matches": 18242,
  "scale": 400,
  "shrink": 0.7,
- "n_teams": 153,
+ "n_teams": 165,
  "teams": {
   " Pipsqueak+4": {
    "rating": 1661.4,
@@ -38,16 +38,22 @@
    "last_date": "2026-10-24"
   },
   "4Pirates": {
-   "rating": 1452.6,
-   "w": 188,
-   "l": 193,
-   "last_date": "2026-12-15"
+   "rating": 1458.3,
+   "w": 194,
+   "l": 206,
+   "last_date": "2026-12-27"
   },
   "4ikibamboni": {
    "rating": 1516.5,
    "w": 43,
    "l": 45,
    "last_date": "2026-12-14"
+  },
+  "7Hope eSports": {
+   "rating": 1390.2,
+   "w": 4,
+   "l": 16,
+   "last_date": "2026-12-21"
   },
   "ALOHADANCE Team": {
    "rating": 1497.1,
@@ -62,10 +68,10 @@
    "last_date": "2026-12-13"
   },
   "Argentina": {
-   "rating": 1453.8,
-   "w": 4,
-   "l": 7,
-   "last_date": "2026-10-11"
+   "rating": 1407.4,
+   "w": 5,
+   "l": 13,
+   "last_date": "2026-12-18"
   },
   "Astra Invicta": {
    "rating": 1603.3,
@@ -79,11 +85,23 @@
    "l": 246,
    "last_date": "2026-12-07"
   },
+  "Avice Team": {
+   "rating": 1507.7,
+   "w": 10,
+   "l": 9,
+   "last_date": "2026-12-22"
+  },
   "BALU": {
    "rating": 1286.8,
    "w": 13,
    "l": 45,
    "last_date": "2026-09-20"
+  },
+  "Belarus": {
+   "rating": 1608.4,
+   "w": 9,
+   "l": 3,
+   "last_date": "2026-12-20"
   },
   "BetBoom Team": {
    "rating": 1751.1,
@@ -122,10 +140,10 @@
    "last_date": "2026-09-13"
   },
   "CasinOK": {
-   "rating": 1484.6,
-   "w": 3,
-   "l": 5,
-   "last_date": "2026-12-15"
+   "rating": 1521.4,
+   "w": 6,
+   "l": 6,
+   "last_date": "2026-12-16"
   },
   "Chandogs": {
    "rating": 1465.4,
@@ -140,10 +158,10 @@
    "last_date": "2026-11-04"
   },
   "Cloud Rising": {
-   "rating": 1589.9,
-   "w": 42,
-   "l": 54,
-   "last_date": "2026-11-28"
+   "rating": 1609.8,
+   "w": 48,
+   "l": 59,
+   "last_date": "2026-12-26"
   },
   "Cloud of Hope": {
    "rating": 1413.5,
@@ -158,10 +176,10 @@
    "last_date": "2026-09-23"
   },
   "Cooman Club": {
-   "rating": 1479.6,
-   "w": 6,
-   "l": 7,
-   "last_date": "2026-09-18"
+   "rating": 1483.9,
+   "w": 11,
+   "l": 11,
+   "last_date": "2026-12-24"
   },
   "Cooman Team": {
    "rating": 1582.6,
@@ -170,10 +188,10 @@
    "last_date": "2026-11-11"
   },
   "CyberHero": {
-   "rating": 1767.5,
-   "w": 78,
-   "l": 49,
-   "last_date": "2026-12-07"
+   "rating": 1691.5,
+   "w": 86,
+   "l": 58,
+   "last_date": "2026-12-25"
   },
   "D family": {
    "rating": 1378.8,
@@ -193,12 +211,6 @@
    "l": 11,
    "last_date": "2026-09-06"
   },
-  "Dandelions": {
-   "rating": 1394.7,
-   "w": 2,
-   "l": 8,
-   "last_date": "2026-07-24"
-  },
   "Dawn Bulls": {
    "rating": 1584.8,
    "w": 25,
@@ -206,10 +218,10 @@
    "last_date": "2026-10-24"
   },
   "Daxak Club": {
-   "rating": 1586.1,
-   "w": 19,
-   "l": 13,
-   "last_date": "2026-09-19"
+   "rating": 1546.9,
+   "w": 29,
+   "l": 24,
+   "last_date": "2026-12-27"
   },
   "Daxak Team": {
    "rating": 1523.1,
@@ -222,6 +234,12 @@
    "w": 93,
    "l": 52,
    "last_date": "2026-11-28"
+  },
+  "Eclipse": {
+   "rating": 1390.4,
+   "w": 4,
+   "l": 12,
+   "last_date": "2026-12-28"
   },
   "Enjoy": {
    "rating": 1480.1,
@@ -242,16 +260,22 @@
    "last_date": "2026-08-28"
   },
   "Froglings": {
-   "rating": 1702.8,
-   "w": 39,
-   "l": 28,
-   "last_date": "2026-12-07"
+   "rating": 1670.7,
+   "w": 42,
+   "l": 33,
+   "last_date": "2026-12-26"
   },
   "GLYPH": {
    "rating": 1682.1,
    "w": 74,
    "l": 38,
    "last_date": "2026-08-03"
+  },
+  "GPK Club": {
+   "rating": 1627.6,
+   "w": 14,
+   "l": 4,
+   "last_date": "2026-12-27"
   },
   "GamerLegion": {
    "rating": 1749.3,
@@ -260,16 +284,22 @@
    "last_date": "2026-12-07"
   },
   "Gorgc Team": {
-   "rating": 1567.7,
-   "w": 12,
-   "l": 6,
-   "last_date": "2026-10-18"
+   "rating": 1497.5,
+   "w": 15,
+   "l": 13,
+   "last_date": "2026-12-20"
+  },
+  "Greece": {
+   "rating": 1571.7,
+   "w": 11,
+   "l": 7,
+   "last_date": "2026-12-18"
   },
   "HULIGANI": {
-   "rating": 1620.3,
-   "w": 58,
-   "l": 61,
-   "last_date": "2026-12-07"
+   "rating": 1631.4,
+   "w": 63,
+   "l": 66,
+   "last_date": "2026-12-21"
   },
   "Hokori": {
    "rating": 1376.0,
@@ -283,11 +313,17 @@
    "l": 79,
    "last_date": "2026-08-10"
   },
+  "Indonesia": {
+   "rating": 1645.9,
+   "w": 10,
+   "l": 1,
+   "last_date": "2026-12-20"
+  },
   "Inner Circle x Insanity": {
-   "rating": 1589.4,
-   "w": 195,
-   "l": 207,
-   "last_date": "2026-12-15"
+   "rating": 1633.8,
+   "w": 203,
+   "l": 212,
+   "last_date": "2026-12-23"
   },
   "InterActive Philippines": {
    "rating": 1433.5,
@@ -307,12 +343,6 @@
    "l": 260,
    "last_date": "2026-10-16"
   },
-  "KW": {
-   "rating": 1462.7,
-   "w": 6,
-   "l": 11,
-   "last_date": "2026-07-28"
-  },
   "Ka4kanarskie cyxariki": {
    "rating": 1569.7,
    "w": 7,
@@ -320,16 +350,22 @@
    "last_date": "2026-11-09"
   },
   "Kalmychata": {
-   "rating": 1679.5,
-   "w": 203,
-   "l": 171,
-   "last_date": "2026-12-13"
+   "rating": 1707.7,
+   "w": 212,
+   "l": 178,
+   "last_date": "2026-12-26"
   },
   "Klim Sani4": {
    "rating": 1709.7,
    "w": 31,
    "l": 13,
    "last_date": "2026-09-13"
+  },
+  "Koma Club": {
+   "rating": 1366.1,
+   "w": 1,
+   "l": 8,
+   "last_date": "2026-12-24"
   },
   "Korb3n Team": {
    "rating": 1407.9,
@@ -344,10 +380,10 @@
    "last_date": "2026-08-01"
   },
   "LEGION": {
-   "rating": 1711.0,
-   "w": 40,
-   "l": 42,
-   "last_date": "2026-12-07"
+   "rating": 1732.1,
+   "w": 46,
+   "l": 49,
+   "last_date": "2026-12-28"
   },
   "LFO": {
    "rating": 1491.7,
@@ -362,10 +398,10 @@
    "last_date": "2026-12-11"
   },
   "Legends Gaming": {
-   "rating": 1531.8,
-   "w": 16,
-   "l": 14,
-   "last_date": "2026-12-15"
+   "rating": 1655.0,
+   "w": 38,
+   "l": 29,
+   "last_date": "2026-12-29"
   },
   "LenS Team": {
    "rating": 1518.6,
@@ -374,10 +410,10 @@
    "last_date": "2026-11-11"
   },
   "Level UP": {
-   "rating": 1505.6,
-   "w": 114,
-   "l": 151,
-   "last_date": "2026-12-15"
+   "rating": 1456.1,
+   "w": 115,
+   "l": 157,
+   "last_date": "2026-12-23"
   },
   "Level Up Academy": {
    "rating": 1478.9,
@@ -385,11 +421,17 @@
    "l": 11,
    "last_date": "2026-11-10"
   },
+  "Lizok_ssk Team": {
+   "rating": 1459.1,
+   "w": 5,
+   "l": 7,
+   "last_date": "2026-12-21"
+  },
   "MODUS": {
-   "rating": 1674.4,
-   "w": 55,
-   "l": 50,
-   "last_date": "2026-12-15"
+   "rating": 1657.0,
+   "w": 75,
+   "l": 65,
+   "last_date": "2026-12-28"
   },
   "MOUZ": {
    "rating": 1521.0,
@@ -403,11 +445,23 @@
    "l": 18,
    "last_date": "2026-11-10"
   },
+  "Monaspa": {
+   "rating": 1556.9,
+   "w": 13,
+   "l": 13,
+   "last_date": "2026-12-28"
+  },
+  "Mongolia": {
+   "rating": 1630.2,
+   "w": 9,
+   "l": 3,
+   "last_date": "2026-12-19"
+  },
   "NS Club": {
-   "rating": 1353.1,
-   "w": 5,
-   "l": 17,
-   "last_date": "2026-09-15"
+   "rating": 1487.7,
+   "w": 17,
+   "l": 23,
+   "last_date": "2026-12-27"
   },
   "NS Team": {
    "rating": 1470.4,
@@ -416,10 +470,10 @@
    "last_date": "2026-09-24"
   },
   "Natus Vincere": {
-   "rating": 1873.8,
-   "w": 259,
+   "rating": 1942.8,
+   "w": 268,
    "l": 186,
-   "last_date": "2026-12-11"
+   "last_date": "2026-12-28"
   },
   "Nemiga Gaming": {
    "rating": 1607.8,
@@ -432,6 +486,12 @@
    "w": 17,
    "l": 22,
    "last_date": "2026-10-31"
+  },
+  "New Zealand": {
+   "rating": 1384.6,
+   "w": 1,
+   "l": 8,
+   "last_date": "2026-12-18"
   },
   "Nigma Galaxy": {
    "rating": 1826.1,
@@ -450,6 +510,18 @@
    "w": 19,
    "l": 20,
    "last_date": "2026-11-14"
+  },
+  "North Macedonia": {
+   "rating": 1508.5,
+   "w": 5,
+   "l": 6,
+   "last_date": "2026-12-19"
+  },
+  "Novus Gaming": {
+   "rating": 1392.3,
+   "w": 1,
+   "l": 8,
+   "last_date": "2026-12-19"
   },
   "OG": {
    "rating": 1784.9,
@@ -482,10 +554,10 @@
    "last_date": "2026-11-28"
   },
   "PuckChamp": {
-   "rating": 1449.8,
-   "w": 58,
-   "l": 104,
-   "last_date": "2026-12-14"
+   "rating": 1415.3,
+   "w": 59,
+   "l": 112,
+   "last_date": "2026-12-19"
   },
   "RE.Arise": {
    "rating": 1512.0,
@@ -500,16 +572,16 @@
    "last_date": "2026-08-02"
   },
   "RISE": {
-   "rating": 1607.5,
-   "w": 7,
-   "l": 8,
-   "last_date": "2026-12-07"
+   "rating": 1616.3,
+   "w": 11,
+   "l": 13,
+   "last_date": "2026-12-27"
   },
   "Recrent Club": {
-   "rating": 1403.6,
-   "w": 3,
-   "l": 7,
-   "last_date": "2026-09-15"
+   "rating": 1385.4,
+   "w": 6,
+   "l": 14,
+   "last_date": "2026-12-24"
   },
   "Red John": {
    "rating": 1432.2,
@@ -518,10 +590,10 @@
    "last_date": "2026-12-15"
   },
   "Resp Gaming": {
-   "rating": 1342.6,
+   "rating": 1325.7,
    "w": 10,
-   "l": 28,
-   "last_date": "2026-11-27"
+   "l": 32,
+   "last_date": "2026-12-19"
   },
   "Roshan Hunters": {
    "rating": 1435.8,
@@ -536,16 +608,16 @@
    "last_date": "2026-10-03"
   },
   "Rostik999 Club": {
-   "rating": 1482.5,
-   "w": 14,
-   "l": 14,
-   "last_date": "2026-09-15"
+   "rating": 1481.5,
+   "w": 20,
+   "l": 20,
+   "last_date": "2026-12-25"
   },
   "Rostikfacekid Club": {
-   "rating": 1540.2,
-   "w": 16,
-   "l": 13,
-   "last_date": "2026-09-17"
+   "rating": 1481.8,
+   "w": 22,
+   "l": 21,
+   "last_date": "2026-12-25"
   },
   "Rottweilas Latam": {
    "rating": 1436.6,
@@ -602,46 +674,40 @@
    "last_date": "2026-09-25"
   },
   "Spirit Academy": {
-   "rating": 1598.1,
-   "w": 146,
-   "l": 191,
-   "last_date": "2026-12-15"
+   "rating": 1524.9,
+   "w": 164,
+   "l": 216,
+   "last_date": "2026-12-28"
   },
   "Stariy Bog Club": {
-   "rating": 1499.4,
-   "w": 18,
-   "l": 20,
-   "last_date": "2026-09-19"
+   "rating": 1490.0,
+   "w": 27,
+   "l": 29,
+   "last_date": "2026-12-26"
   },
   "Stariy bog Team": {
-   "rating": 1495.6,
-   "w": 16,
-   "l": 21,
-   "last_date": "2026-10-18"
+   "rating": 1460.9,
+   "w": 21,
+   "l": 28,
+   "last_date": "2026-12-21"
   },
   "Stray Club": {
-   "rating": 1491.1,
-   "w": 15,
-   "l": 15,
-   "last_date": "2026-09-18"
+   "rating": 1465.0,
+   "w": 18,
+   "l": 21,
+   "last_date": "2026-12-24"
   },
   "Stray Team": {
-   "rating": 1362.4,
-   "w": 53,
-   "l": 61,
-   "last_date": "2026-11-06"
+   "rating": 1515.3,
+   "w": 65,
+   "l": 65,
+   "last_date": "2026-12-22"
   },
   "TEAM VISION": {
    "rating": 1824.3,
    "w": 22,
    "l": 9,
    "last_date": "2026-08-23"
-  },
-  "Team AION": {
-   "rating": 1379.2,
-   "w": 6,
-   "l": 18,
-   "last_date": "2026-07-25"
   },
   "Team Allied": {
    "rating": 1452.0,
@@ -680,10 +746,10 @@
    "last_date": "2026-12-13"
   },
   "Team Lynx": {
-   "rating": 1598.7,
-   "w": 265,
-   "l": 264,
-   "last_date": "2026-12-12"
+   "rating": 1608.9,
+   "w": 275,
+   "l": 272,
+   "last_date": "2026-12-24"
   },
   "Team Nemesis": {
    "rating": 1726.5,
@@ -698,10 +764,10 @@
    "last_date": "2026-11-19"
   },
   "Team Resilience": {
-   "rating": 1649.3,
-   "w": 57,
-   "l": 41,
-   "last_date": "2026-12-07"
+   "rating": 1647.0,
+   "w": 65,
+   "l": 46,
+   "last_date": "2026-12-26"
   },
   "Team Spirit": {
    "rating": 1876.9,
@@ -710,10 +776,10 @@
    "last_date": "2026-12-12"
   },
   "Team Synapse": {
-   "rating": 1625.8,
-   "w": 121,
-   "l": 84,
-   "last_date": "2026-12-15"
+   "rating": 1608.3,
+   "w": 129,
+   "l": 92,
+   "last_date": "2026-12-28"
   },
   "Team Syntax": {
    "rating": 1423.2,
@@ -722,10 +788,10 @@
    "last_date": "2026-08-29"
   },
   "Team Tidebound": {
-   "rating": 1641.2,
-   "w": 142,
-   "l": 109,
-   "last_date": "2026-12-07"
+   "rating": 1658.8,
+   "w": 149,
+   "l": 116,
+   "last_date": "2026-12-27"
   },
   "Team Yandex": {
    "rating": 2065.2,
@@ -764,10 +830,10 @@
    "last_date": "2026-09-25"
   },
   "Troll Division": {
-   "rating": 1408.3,
-   "w": 8,
-   "l": 16,
-   "last_date": "2026-12-10"
+   "rating": 1382.9,
+   "w": 13,
+   "l": 27,
+   "last_date": "2026-12-29"
   },
   "Two Move": {
    "rating": 1663.3,
@@ -776,10 +842,10 @@
    "last_date": "2026-09-24"
   },
   "V": {
-   "rating": 1570.5,
-   "w": 13,
-   "l": 10,
-   "last_date": "2026-12-13"
+   "rating": 1546.0,
+   "w": 27,
+   "l": 25,
+   "last_date": "2026-12-28"
   },
   "Vici Gaming": {
    "rating": 1692.3,
@@ -806,10 +872,10 @@
    "last_date": "2026-11-18"
   },
   "Xtreme Gaming": {
-   "rating": 1777.5,
-   "w": 270,
-   "l": 223,
-   "last_date": "2026-12-11"
+   "rating": 1814.6,
+   "w": 279,
+   "l": 224,
+   "last_date": "2026-12-27"
   },
   "YBN Club": {
    "rating": 1407.3,
@@ -824,10 +890,10 @@
    "last_date": "2026-09-27"
   },
   "Yakult Brothers": {
-   "rating": 1500.7,
-   "w": 196,
-   "l": 224,
-   "last_date": "2026-11-11"
+   "rating": 1477.0,
+   "w": 198,
+   "l": 229,
+   "last_date": "2026-12-20"
   },
   "Yangon Galacticos": {
    "rating": 1547.4,
@@ -836,10 +902,10 @@
    "last_date": "2026-11-27"
   },
   "Yellow Submarine": {
-   "rating": 1723.1,
-   "w": 307,
-   "l": 249,
-   "last_date": "2026-12-07"
+   "rating": 1801.4,
+   "w": 347,
+   "l": 262,
+   "last_date": "2026-12-29"
   },
   "Zenith": {
    "rating": 1446.8,
@@ -848,10 +914,10 @@
    "last_date": "2026-11-10"
   },
   "Zero Tenacity": {
-   "rating": 1576.6,
-   "w": 475,
-   "l": 421,
-   "last_date": "2026-12-15"
+   "rating": 1707.5,
+   "w": 513,
+   "l": 442,
+   "last_date": "2026-12-29"
   },
   "angry birds": {
    "rating": 1688.5,
@@ -871,11 +937,17 @@
    "l": 32,
    "last_date": "2026-10-17"
   },
+  "ggsel": {
+   "rating": 1474.3,
+   "w": 6,
+   "l": 13,
+   "last_date": "2026-12-28"
+  },
   "gpk Team": {
-   "rating": 1457.6,
-   "w": 3,
-   "l": 8,
-   "last_date": "2026-09-25"
+   "rating": 1503.7,
+   "w": 11,
+   "l": 12,
+   "last_date": "2026-12-22"
   },
   "old blood": {
    "rating": 1411.3,
@@ -884,10 +956,10 @@
    "last_date": "2026-12-14"
   },
   "potn9ki": {
-   "rating": 1384.7,
-   "w": 19,
-   "l": 44,
-   "last_date": "2026-11-23"
+   "rating": 1436.4,
+   "w": 27,
+   "l": 54,
+   "last_date": "2026-12-28"
   },
   "rostikfacekid TEAM": {
    "rating": 1486.4,
@@ -914,10 +986,10 @@
    "last_date": "2026-09-18"
   },
   "zxcursed Team": {
-   "rating": 1466.8,
-   "w": 4,
-   "l": 5,
-   "last_date": "2026-10-15"
+   "rating": 1421.1,
+   "w": 5,
+   "l": 9,
+   "last_date": "2026-12-18"
   },
   "ЯЧЁ123": {
    "rating": 1430.2,

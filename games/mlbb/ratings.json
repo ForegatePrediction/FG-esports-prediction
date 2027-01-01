@@ -1,11 +1,11 @@
 {
  "game": "mlbb",
- "updated": "2026-12-16",
- "last_match_date": "2026-12-13",
- "source_matches": 5594,
+ "updated": "2027-01-01",
+ "last_match_date": "2026-12-30",
+ "source_matches": 5724,
  "scale": 400,
  "shrink": 1.0,
- "n_teams": 94,
+ "n_teams": 90,
  "teams": {
   " Evil Eye Esports": {
    "rating": 1426.6,
@@ -50,10 +50,10 @@
    "last_date": "2026-11-13"
   },
   "Aurevia Team": {
-   "rating": 1658.5,
-   "w": 38,
-   "l": 27,
-   "last_date": "2026-11-15"
+   "rating": 1672.7,
+   "w": 41,
+   "l": 28,
+   "last_date": "2026-12-18"
   },
   "Aurora Gaming": {
    "rating": 1708.1,
@@ -66,6 +66,12 @@
    "w": 153,
    "l": 101,
    "last_date": "2026-10-25"
+  },
+  "Aurora Hunters": {
+   "rating": 1383.6,
+   "w": 4,
+   "l": 13,
+   "last_date": "2026-12-27"
   },
   "Bacon Time": {
    "rating": 1572.9,
@@ -128,10 +134,10 @@
    "last_date": "2026-10-17"
   },
   "DianFengYaoGuai": {
-   "rating": 1498.7,
-   "w": 13,
-   "l": 22,
-   "last_date": "2026-08-07"
+   "rating": 1512.2,
+   "w": 15,
+   "l": 24,
+   "last_date": "2026-12-18"
   },
   "EVOS": {
    "rating": 1551.6,
@@ -146,34 +152,22 @@
    "last_date": "2026-08-05"
   },
   "Evil": {
-   "rating": 1491.0,
-   "w": 12,
-   "l": 15,
-   "last_date": "2026-12-11"
+   "rating": 1577.3,
+   "w": 31,
+   "l": 28,
+   "last_date": "2026-12-30"
   },
   "FUT Esports": {
-   "rating": 1725.1,
-   "w": 28,
-   "l": 11,
-   "last_date": "2026-11-15"
+   "rating": 1725.0,
+   "w": 37,
+   "l": 14,
+   "last_date": "2026-12-20"
   },
   "Falcon Esports": {
    "rating": 1723.9,
    "w": 45,
    "l": 24,
    "last_date": "2026-12-13"
-  },
-  "Falcons Vega": {
-   "rating": 1536.5,
-   "w": 5,
-   "l": 4,
-   "last_date": "2026-07-16"
-  },
-  "Falcons Vega MENA": {
-   "rating": 1514.8,
-   "w": 5,
-   "l": 5,
-   "last_date": "2026-07-16"
   },
   "Full Sense": {
    "rating": 1391.2,
@@ -205,17 +199,11 @@
    "l": 11,
    "last_date": "2026-08-06"
   },
-  "Geltek Cyber Team": {
-   "rating": 1593.7,
-   "w": 10,
-   "l": 4,
-   "last_date": "2026-07-18"
-  },
   "Guangzhou Gaming": {
-   "rating": 1564.9,
-   "w": 9,
-   "l": 9,
-   "last_date": "2026-07-26"
+   "rating": 1539.7,
+   "w": 10,
+   "l": 12,
+   "last_date": "2026-12-17"
   },
   "HARD GRIND": {
    "rating": 1467.5,
@@ -228,12 +216,6 @@
    "w": 5,
    "l": 34,
    "last_date": "2026-10-11"
-  },
-  "IGNITE Gaming": {
-   "rating": 1428.8,
-   "w": 5,
-   "l": 11,
-   "last_date": "2026-07-24"
   },
   "Indonesia": {
    "rating": 1503.5,
@@ -271,6 +253,12 @@
    "l": 3,
    "last_date": "2026-09-30"
   },
+  "Martial Mayhem TM": {
+   "rating": 1346.0,
+   "w": 4,
+   "l": 15,
+   "last_date": "2026-12-29"
+  },
   "Mongolia": {
    "rating": 1499.4,
    "w": 4,
@@ -283,17 +271,23 @@
    "l": 3,
    "last_date": "2026-10-01"
   },
+  "Mythic SEAL": {
+   "rating": 1502.9,
+   "w": 33,
+   "l": 35,
+   "last_date": "2026-12-29"
+  },
+  "NAVI Junior": {
+   "rating": 1579.9,
+   "w": 17,
+   "l": 12,
+   "last_date": "2026-12-29"
+  },
   "Natus Vincere": {
    "rating": 1641.5,
    "w": 75,
    "l": 98,
    "last_date": "2026-11-08"
-  },
-  "Natus Vincere FE PH": {
-   "rating": 1577.6,
-   "w": 11,
-   "l": 7,
-   "last_date": "2026-07-18"
   },
   "Never maind": {
    "rating": 1411.4,
@@ -332,10 +326,10 @@
    "last_date": "2026-11-14"
   },
   "PRO Esports": {
-   "rating": 1544.7,
-   "w": 50,
-   "l": 48,
-   "last_date": "2026-11-12"
+   "rating": 1628.8,
+   "w": 72,
+   "l": 61,
+   "last_date": "2026-12-30"
   },
   "RRQ Hoshi": {
    "rating": 1463.5,
@@ -361,12 +355,6 @@
    "l": 21,
    "last_date": "2026-10-04"
   },
-  "SAETA": {
-   "rating": 1536.2,
-   "w": 5,
-   "l": 4,
-   "last_date": "2026-07-16"
-  },
   "SOLYX": {
    "rating": 1477.4,
    "w": 20,
@@ -374,10 +362,10 @@
    "last_date": "2026-10-11"
   },
   "Saigon Phantom": {
-   "rating": 1507.2,
-   "w": 4,
-   "l": 4,
-   "last_date": "2026-12-12"
+   "rating": 1532.5,
+   "w": 9,
+   "l": 9,
+   "last_date": "2026-12-20"
   },
   "See You Soon": {
    "rating": 1357.2,
@@ -408,12 +396,6 @@
    "w": 4,
    "l": 8,
    "last_date": "2026-09-09"
-  },
-  "Team Falcons": {
-   "rating": 1523.9,
-   "w": 27,
-   "l": 35,
-   "last_date": "2026-07-26"
   },
   "Team Falcons Academy": {
    "rating": 1560.7,
@@ -475,6 +457,12 @@
    "l": 68,
    "last_date": "2026-11-01"
   },
+  "Team Secret": {
+   "rating": 1594.9,
+   "w": 21,
+   "l": 10,
+   "last_date": "2026-12-30"
+  },
   "Team Spirit": {
    "rating": 1922.5,
    "w": 289,
@@ -493,18 +481,6 @@
    "l": 89,
    "last_date": "2026-10-31"
   },
-  "Team Vitality": {
-   "rating": 1589.4,
-   "w": 5,
-   "l": 3,
-   "last_date": "2026-07-29"
-  },
-  "Team Vitality FE": {
-   "rating": 1645.9,
-   "w": 13,
-   "l": 4,
-   "last_date": "2026-07-18"
-  },
   "Team Wizer": {
    "rating": 1591.9,
    "w": 10,
@@ -512,16 +488,16 @@
    "last_date": "2026-09-09"
   },
   "Team Yandex": {
-   "rating": 1790.5,
-   "w": 97,
+   "rating": 1809.8,
+   "w": 101,
    "l": 62,
-   "last_date": "2026-11-15"
+   "last_date": "2026-12-17"
   },
   "Tenacity": {
-   "rating": 1539.3,
+   "rating": 1492.7,
    "w": 34,
-   "l": 23,
-   "last_date": "2026-12-11"
+   "l": 27,
+   "last_date": "2026-12-18"
   },
   "The MongolZ": {
    "rating": 1449.1,
@@ -541,6 +517,12 @@
    "l": 32,
    "last_date": "2026-11-12"
   },
+  "Titan Esports Club AR": {
+   "rating": 1550.4,
+   "w": 4,
+   "l": 5,
+   "last_date": "2026-12-19"
+  },
   "Twisted Minds PH": {
    "rating": 1331.0,
    "w": 47,
@@ -548,22 +530,16 @@
    "last_date": "2026-10-11"
   },
   "Valee Thai Esports": {
-   "rating": 1456.2,
-   "w": 19,
-   "l": 26,
-   "last_date": "2026-10-16"
+   "rating": 1383.8,
+   "w": 22,
+   "l": 38,
+   "last_date": "2026-12-27"
   },
   "Valhalla": {
    "rating": 1489.3,
    "w": 35,
    "l": 44,
    "last_date": "2026-11-12"
-  },
-  "Yangon Galacticos": {
-   "rating": 1724.3,
-   "w": 44,
-   "l": 23,
-   "last_date": "2026-08-01"
   },
   "eArena": {
    "rating": 1357.5,
