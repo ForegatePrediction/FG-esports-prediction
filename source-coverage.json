@@ -1,6 +1,6 @@
 {
   "lol": {
-    "checked_at": "2027-01-01T12:22:06.519371+00:00",
+    "checked_at": "2027-01-02T11:12:46.978068+00:00",
     "source": "Oracle's Elixir",
     "leagues": {
       "DCup": {
@@ -361,7 +361,7 @@
     }
   },
   "dota2": {
-    "checked_at": "2027-01-01T12:22:09.699988+00:00",
+    "checked_at": "2027-01-02T11:12:50.010835+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "PARI Universe": {
@@ -562,7 +562,7 @@
     }
   },
   "cs2": {
-    "checked_at": "2027-01-01T12:22:12.985699+00:00",
+    "checked_at": "2027-01-02T11:12:53.692157+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "Gamers Club Liga Série A": {
@@ -971,9 +971,9 @@
         "latest_event": "2026 Playoffs"
       },
       "Asian Champions League": {
-        "matches": 43,
-        "latest_match": "2026-05-17",
-        "latest_event": "2026 Playoffs"
+        "matches": 45,
+        "latest_match": "2027-01-02",
+        "latest_event": "Challenger season 1 2027 Playoffs"
       },
       "BLAST Rivals": {
         "matches": 52,
@@ -1593,7 +1593,7 @@
     }
   },
   "valorant": {
-    "checked_at": "2027-01-01T12:22:14.327110+00:00",
+    "checked_at": "2027-01-02T11:12:55.193916+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "VCT": {
@@ -1734,7 +1734,7 @@
     }
   },
   "kog": {
-    "checked_at": "2027-01-01T12:22:15.520386+00:00",
+    "checked_at": "2027-01-02T11:12:56.583688+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "RoV Pro League": {
@@ -1748,9 +1748,9 @@
         "latest_event": "Winter 2026 Playoffs"
       },
       "King Pro League": {
-        "matches": 672,
-        "latest_match": "2027-01-01",
-        "latest_event": "Spring 2027 Stage 1 Group 3"
+        "matches": 674,
+        "latest_match": "2027-01-02",
+        "latest_event": "Spring 2027 Stage 1 Group 2"
       },
       "Garena Challenger Series": {
         "matches": 126,
@@ -1763,12 +1763,12 @@
         "latest_event": "2026 Playoffs"
       },
       "KPL Growth League": {
-        "matches": 571,
-        "latest_match": "2026-09-16",
-        "latest_event": "Promotion 2027 Playoffs"
+        "matches": 573,
+        "latest_match": "2027-01-02",
+        "latest_event": "Spring 2027 Group Stage"
       },
       "Honor of Kings": {
-        "matches": 282,
+        "matches": 283,
         "latest_match": "2027-01-01",
         "latest_event": "International Championship 2026 Playoffs"
       },
@@ -1795,7 +1795,7 @@
     }
   },
   "mlbb": {
-    "checked_at": "2027-01-01T12:22:16.837222+00:00",
+    "checked_at": "2027-01-02T11:12:58.173920+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "MPL Cambodia": {
@@ -1906,7 +1906,7 @@
     }
   },
   "r6": {
-    "checked_at": "2027-01-01T12:22:18.076493+00:00",
+    "checked_at": "2027-01-02T11:12:59.613939+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "Challenger League": {
@@ -2002,7 +2002,7 @@
     }
   },
   "ow": {
-    "checked_at": "2027-01-01T12:22:19.262957+00:00",
+    "checked_at": "2027-01-02T11:13:01.151510+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "OCS": {
@@ -2023,7 +2023,7 @@
     }
   },
   "cod": {
-    "checked_at": "2027-01-01T12:22:20.547830+00:00",
+    "checked_at": "2027-01-02T11:13:02.537804+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "Esports World Cup": {
@@ -2049,7 +2049,7 @@
     }
   },
   "scbw": {
-    "checked_at": "2027-01-01T12:22:21.599060+00:00",
+    "checked_at": "2027-01-02T11:13:03.839742+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "ASL": {
@@ -2075,7 +2075,7 @@
     }
   },
   "sc2": {
-    "checked_at": "2027-01-01T12:22:24.038288+00:00",
+    "checked_at": "2027-01-02T11:13:05.077040+00:00",
     "source": "PandaScore free Fixtures",
     "leagues": {
       "IntoTheTV x SOOP SC2 League": {
